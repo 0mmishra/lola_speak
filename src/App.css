@@ -13,9 +13,34 @@
 }
 
 .video-wrapper video {
-  max-width: 100%;   /* responsive to screen */
-  width: 500px;      /* fixed default size */
+  max-width: 480px;  /* responsive with max-width of 480px */
+  width: 100%;       /* takes full width up to max-width */
   height: auto;      /* keeps aspect ratio */
   border-radius: 10px;
   box-shadow: 0 4px 12px rgba(0, 0, 0, 0.2);
+}
+
+/* Mobile responsiveness */
+@media (max-width: 768px) {
+  .lesson-container {
+    padding: 0.75rem;
+  }
+  
+  .video-wrapper video {
+    max-width: 100%;
+    margin: 0 10px; /* small margin on mobile */
+    border-radius: 8px; /* slightly smaller border radius on mobile */
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.15); /* lighter shadow on mobile */
+  }
+}
+
+@media (max-width: 480px) {
+  .lesson-container {
+    padding: 0.5rem;
+  }
+  
+  .video-wrapper video {
+    margin: 0 5px; /* even smaller margin on very small screens */
+    border-radius: 6px;
+  }
 }
