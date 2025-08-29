@@ -1,0 +1,7 @@
+[
+  { "time": 3, "expected": "Hello" },
+  { "time": 8, "expected": "Good morning" },
+  { "time": 12, "expected": "Good afternoon" },
+  { "time": 18, "expected": "Good evening" },
+  { "time": 25, "expected": "How are you?" }
+]
