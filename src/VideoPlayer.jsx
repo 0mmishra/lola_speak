@@ -11,18 +11,16 @@ export default function VideoPlayer() {
 
   // ✅ Greeting lesson script only
   const defaultScript = [
-    { time: 13, expected: "Hello" },
-    { time: 18, expected: "Good morning" },
-    { time: 22, expected: "Good afternoon" },
-    { time: 25, expected: "Good evening" },
-    { time: 29, expected: "How are you" },
-    { time: 35, expected: "I’m fine, thank you" },
-    { time: 38, expected: "Nice to meet you" }
+    { time: 3, expected: "Hello" },
+    { time: 8, expected: "Good morning" },
+    { time: 12, expected: "Good afternoon" },
+    { time: 18, expected: "Good evening" },
+    { time: 25, expected: "How are you?" }
   ];
 
   useEffect(() => {
-    // Try to load script1.json, fallback to default
-    fetch("/script1.json")
+    // Try to load script.json, fallback to default
+    fetch("/script.json")
       .then((r) => {
         if (!r.ok) throw new Error("Not found");
         return r.json();
